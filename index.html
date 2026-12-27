@@ -1,0 +1,876 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Koppula Lakshmi Sowjanya | Software Engineer Portfolio</title>
+  <meta name="description" content="Personal portfolio of Koppula Lakshmi Sowjanya — Computer Science Engineering (Honors) undergraduate, aspiring Software Engineer, AI/ML enthusiast, and full-stack developer. Explore projects, internships, certifications, and achievements." />
+  <meta name="author" content="Koppula Lakshmi Sowjanya" />
+  <meta name="theme-color" content="#2D6A4F" />
+
+  <!-- Open Graph Metadata -->
+  <meta property="og:title" content="Koppula Lakshmi Sowjanya | Software Engineer Portfolio" />
+  <meta property="og:description" content="Building Intelligent Solutions Through Code & Innovation — Explore verified software engineering, AI/ML, full-stack, and IoT projects." />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Koppula Lakshmi Sowjanya | Software Engineer Portfolio" />
+  <meta name="twitter:description" content="Computer Science Engineering undergraduate · 9.51 CGPA · AI/ML & Full-Stack Projects." />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@1&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+  <!-- Font Awesome 6 -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+
+  <!-- Custom Stylesheets -->
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+  <a href="#mainContent" class="skip-link">Skip to main content</a>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- ======================================================================
+       NAVIGATION BAR
+       ====================================================================== -->
+  <nav class="navbar navbar-expand-xl fixed-top portfolio-nav" id="mainNavbar" aria-label="Primary Navigation">
+    <div class="container">
+      <a class="navbar-brand brand-mark" href="#home" aria-label="Sowjanya Portfolio Home">
+        SOWJANYA<span class="brand-dot" aria-hidden="true"></span>
+      </a>
+
+      <div class="d-flex align-items-center gap-2 d-xl-none">
+        <button type="button" class="theme-toggle-btn" id="themeToggleBtnMobile" aria-label="Switch to dark mode" onclick="document.getElementById('themeToggleBtn').click()">
+          <i class="fa-solid fa-moon" aria-hidden="true"></i>
+        </button>
+        <button class="navbar-toggler nav-toggler-custom" type="button"
+                data-bs-toggle="collapse" data-bs-target="#navbarMain"
+                aria-controls="navbarMain" aria-expanded="false" aria-label="Toggle navigation menu">
+          <i class="fa-solid fa-bars" aria-hidden="true"></i>
+        </button>
+      </div>
+
+      <div class="collapse navbar-collapse" id="navbarMain">
+        <ul class="navbar-nav mx-auto mb-2 mb-xl-0 align-items-xl-center gap-xl-1">
+          <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
+          <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+          <li class="nav-item"><a class="nav-link" href="#internships">Internships</a></li>
+          <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="#achievements">Achievements</a></li>
+          <li class="nav-item"><a class="nav-link" href="#certifications">Certifications</a></li>
+          <li class="nav-item"><a class="nav-link" href="#leadership">Leadership</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+
+        <div class="d-flex align-items-center gap-2 mt-3 mt-xl-0">
+          <button type="button" class="theme-toggle-btn d-none d-xl-inline-flex" id="themeToggleBtn" aria-label="Switch to dark mode">
+            <i class="fa-solid fa-moon" aria-hidden="true"></i>
+          </button>
+          <a href="assets/resume/KOPPULA_LAKSHMI_SOWJANYA_ATS_RESUME.pdf"
+             download="KOPPULA_LAKSHMI_SOWJANYA_ATS_RESUME.pdf"
+             data-resume-download
+             class="btn-brand-primary btn-sm-pill">
+            <i class="fa-solid fa-file-arrow-down" aria-hidden="true"></i>
+            Download Resume
+          </a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <main id="mainContent" style="padding-top: var(--nav-height);">
+
+    <!-- ====================================================================
+         HERO SECTION
+         ==================================================================== -->
+    <section id="home" class="hero-section">
+      <div class="hero-blob hero-blob-green" aria-hidden="true"></div>
+      <div class="hero-blob hero-blob-pink" aria-hidden="true"></div>
+
+      <div class="container hero-content">
+        <div class="row align-items-center g-5">
+          <!-- Left Content -->
+          <div class="col-lg-7 hero-enter">
+            <div class="hero-badge">
+              <span class="status-pulse" aria-hidden="true"></span>
+              Open to Software Engineering &amp; AI/ML Opportunities · GATE Qualified
+            </div>
+
+            <p class="hero-name mb-2">Koppula Lakshmi Sowjanya</p>
+            <h1 class="hero-title">
+              Building Intelligent Solutions Through Code &amp; <span class="serif-italic text-green-deep">Innovation.</span>
+            </h1>
+
+            <div class="hero-typing-wrap" aria-live="polite">
+              <span class="hero-typing-prefix">I am an</span>
+              <span id="typedRole">Aspiring Software Engineer</span>
+              <span class="typing-cursor" aria-hidden="true"></span>
+            </div>
+
+            <p class="hero-intro">
+              I am a Computer Science Engineering undergraduate at Pragati Engineering College with a strong academic record and a passion for software engineering, problem-solving, Artificial Intelligence, Machine Learning, Data Science, and web development. I enjoy transforming ideas into practical applications through programming, innovative projects, and continuous learning.
+            </p>
+
+            <div class="hero-cta-group">
+              <a href="#projects" class="btn-brand-primary">
+                <i class="fa-solid fa-rocket" aria-hidden="true"></i>
+                Explore My Projects
+              </a>
+              <a href="assets/resume/KOPPULA_LAKSHMI_SOWJANYA_ATS_RESUME.pdf"
+                 download="KOPPULA_LAKSHMI_SOWJANYA_ATS_RESUME.pdf"
+                 data-resume-download
+                 class="btn-brand-secondary">
+                <i class="fa-solid fa-download" aria-hidden="true"></i>
+                Download Resume
+              </a>
+              <a href="#contact" class="btn-brand-outline">
+                <i class="fa-regular fa-paper-plane" aria-hidden="true"></i>
+                Let's Connect
+              </a>
+            </div>
+
+            <div class="hero-socials">
+              <span class="hero-social-label">Profiles</span>
+              <a href="https://github.com/23A31A0514" target="_blank" rel="noopener noreferrer"
+                 class="icon-circle-link" aria-label="GitHub profile (opens in new tab)" title="GitHub">
+                <i class="fa-brands fa-github" aria-hidden="true"></i>
+              </a>
+              <a href="https://www.linkedin.com/in/lakshmi-sowjanya-koppula-b95920295/" target="_blank" rel="noopener noreferrer"
+                 class="icon-circle-link" aria-label="LinkedIn profile (opens in new tab)" title="LinkedIn">
+                <i class="fa-brands fa-linkedin-in" aria-hidden="true"></i>
+              </a>
+              <a href="https://leetcode.com/u/23A31A0514/" target="_blank" rel="noopener noreferrer"
+                 class="icon-circle-link" aria-label="LeetCode profile (opens in new tab)" title="LeetCode">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M13.483 0a1.374 1.374 0 0 0-.961.438L7.116 6.226l-3.854 4.126a5.266 5.266 0 0 0-1.209 2.104 5.35 5.35 0 0 0-.125.513 5.527 5.527 0 0 0 .062 2.362 5.83 5.83 0 0 0 .349 1.017 5.938 5.938 0 0 0 1.271 1.818l4.277 4.193.039.038c2.248 2.165 5.852 2.133 8.063-.074l2.396-2.392c.54-.54.54-1.414.003-1.955a1.378 1.378 0 0 0-1.951-.003l-2.396 2.392a3.021 3.021 0 0 1-4.205.038l-.02-.019-4.276-4.193c-.652-.64-.972-1.469-.948-2.263a2.68 2.68 0 0 1 .066-.523 2.545 2.545 0 0 1 .619-1.164L9.13 8.114c1.058-1.134 3.204-1.27 4.43-.278l3.501 2.831c.593.48 1.461.387 1.94-.207a1.384 1.384 0 0 0-.207-1.943l-3.5-2.831c-.8-.647-1.766-1.045-2.774-1.202l2.015-2.158A1.384 1.384 0 0 0 13.483 0zm-2.866 12.815a1.38 1.38 0 0 0-1.38 1.382 1.38 1.38 0 0 0 1.38 1.382H20.79a1.38 1.38 0 0 0 1.38-1.382 1.38 1.38 0 0 0-1.38-1.382z"/>
+                </svg>
+              </a>
+            </div>
+
+            <div class="hero-stats-strip">
+              <div>
+                <div class="hero-stat-num">9.51<span class="fs-6 text-muted fw-semibold">/10</span></div>
+                <div class="hero-stat-label">B.Tech Honors CGPA</div>
+              </div>
+              <div>
+                <div class="hero-stat-num">6</div>
+                <div class="hero-stat-label">Featured Projects</div>
+              </div>
+              <div>
+                <div class="hero-stat-num">5</div>
+                <div class="hero-stat-label">Cloud &amp; Tech Certs</div>
+              </div>
+              <div>
+                <div class="hero-stat-num">2027</div>
+                <div class="hero-stat-label">Expected Graduation</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Visual: Tasteful Profile Placeholder (No AI face) -->
+          <div class="col-lg-5 hero-enter-delay">
+            <div class="hero-visual">
+              <div class="profile-frame-outer">
+                <div class="profile-deco-ring" aria-hidden="true"></div>
+                <div class="profile-deco-blob" aria-hidden="true"></div>
+
+                <div class="hero-float-chip chip-top float-slow" aria-hidden="true">
+                  <div class="chip-icon green"><i class="fa-solid fa-graduation-cap"></i></div>
+                  <div>
+                    <div class="chip-value">9.51 CGPA</div>
+                    <div class="chip-label">CSE (Honors)</div>
+                  </div>
+                </div>
+
+                <div class="profile-placeholder-card" aria-label="Profile monogram placeholder">
+                  <div class="profile-placeholder-inner">
+                    <div class="monogram-badge" aria-hidden="true">LS</div>
+                    <p class="placeholder-label">Koppula Lakshmi Sowjanya</p>
+                    <p class="placeholder-sub">
+                      B.Tech CSE (Honors) · Pragati Engineering College · Andhra Pradesh, India
+                    </p>
+                    <div class="placeholder-tag-grid">
+                      <span class="mini-pill">Software Eng.</span>
+                      <span class="mini-pill pink">AI / ML</span>
+                      <span class="mini-pill">Full Stack</span>
+                      <span class="mini-pill pink">Cloud</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="hero-float-chip chip-bottom float-reverse" aria-hidden="true">
+                  <div class="chip-icon pink"><i class="fa-solid fa-trophy"></i></div>
+                  <div>
+                    <div class="chip-value">GRID 8.0</div>
+                    <div class="chip-label">Runner Up</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         ABOUT ME
+         ==================================================================== -->
+    <section id="about" class="section-pad">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow"><span class="dot"></span> About Me</span>
+          <h2 class="section-title">Driven by Curiosity, Grounded in Engineering</h2>
+          <p class="section-subtitle">
+            Combining strong computer science fundamentals with practical software engineering, AI/ML experimentation, and collaborative leadership.
+          </p>
+          <div class="section-divider-accent"></div>
+        </div>
+
+        <div class="row g-4 align-items-stretch">
+          <div class="col-lg-5 reveal">
+            <div class="about-card">
+              <h3 class="h4 fw-bold text-green-deep mb-3">A Builder Who Learns by Shipping</h3>
+              <p class="text-secondary-custom">
+                I am a Computer Science Engineering undergraduate pursuing <strong>B.Tech in Computer Science and Engineering (Honors)</strong> at Pragati Engineering College. I have a strong interest in software development, Data Structures and Algorithms, Artificial Intelligence, Machine Learning, Cloud Computing, and Data Science.
+              </p>
+              <p class="text-secondary-custom mb-0">
+                My learning journey spans real-world full-stack applications, multi-agent AI tooling, virtual internships, industry certifications, hackathons, and campus leadership. I believe in learning by building, solving practical problems, and continuously sharpening my technical depth.
+              </p>
+              <div class="focus-pills">
+                <span class="focus-pill">Software Development</span>
+                <span class="focus-pill pink">AI &amp; Machine Learning</span>
+                <span class="focus-pill">GATE Qualified (3rd Year)</span>
+                <span class="focus-pill pink">Cloud Technologies</span>
+                <span class="focus-pill">DSA &amp; Problem Solving</span>
+                <span class="focus-pill pink">Data Science</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-7">
+            <div class="row g-3 h-100">
+              <div class="col-sm-6 reveal reveal-delay-1">
+                <div class="about-highlight-card mint">
+                  <div class="highlight-icon"><i class="fa-solid fa-award" aria-hidden="true"></i></div>
+                  <h3>Academic Excellence</h3>
+                  <p>
+                    Maintaining a <strong>9.51 / 10 CGPA</strong> in B.Tech CSE (Honors) and <strong>GATE qualified</strong> in 3rd year, following <strong>98.8%</strong> in Intermediate and <strong>100%</strong> in SSC.
+                  </p>
+                </div>
+              </div>
+              <div class="col-sm-6 reveal reveal-delay-2">
+                <div class="about-highlight-card pink">
+                  <div class="highlight-icon"><i class="fa-solid fa-code" aria-hidden="true"></i></div>
+                  <h3>Technical Skills</h3>
+                  <p>
+                    Grounded in C, Java, Python, core CS fundamentals, SQL, web development, and hands-on AWS, ServiceNow, Salesforce, and AI tooling.
+                  </p>
+                </div>
+              </div>
+              <div class="col-sm-6 reveal reveal-delay-2">
+                <div class="about-highlight-card pink">
+                  <div class="highlight-icon"><i class="fa-solid fa-diagram-project" aria-hidden="true"></i></div>
+                  <h3>Project Development</h3>
+                  <p>
+                    Built full-stack platforms, multi-agent LangGraph tools, ML prediction apps, Gemini-powered chatbots, and award-winning IoT prototypes.
+                  </p>
+                </div>
+              </div>
+              <div class="col-sm-6 reveal reveal-delay-3">
+                <div class="about-highlight-card mint">
+                  <div class="highlight-icon"><i class="fa-solid fa-seedling" aria-hidden="true"></i></div>
+                  <h3>Continuous Learning</h3>
+                  <p>
+                    Actively strengthening engineering breadth through virtual internships, NPTEL coursework, competitive coding profiles, and technical events.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         EDUCATION TIMELINE
+         ==================================================================== -->
+    <section id="education" class="section-pad section-tint">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow"><span class="dot"></span> Education</span>
+          <h2 class="section-title">Academic Journey</h2>
+          <p class="section-subtitle">
+            Consistent excellence across undergraduate engineering, intermediate sciences, and secondary education.
+          </p>
+          <div class="section-divider-accent"></div>
+        </div>
+
+        <div class="edu-timeline">
+          <div class="edu-item reveal">
+            <span class="edu-marker" aria-hidden="true"></span>
+            <article class="edu-card edu-featured">
+              <div class="edu-top-row">
+                <div>
+                  <span class="tech-tag mb-2 d-inline-block">Undergraduate · Honors</span>
+                  <h3 class="edu-degree">B.Tech – Computer Science &amp; Engineering (Honors)</h3>
+                  <p class="edu-school">Pragati Engineering College</p>
+                  <div class="edu-meta">
+                    <span><i class="fa-solid fa-location-dot" aria-hidden="true"></i>Surampalem, Andhra Pradesh, India</span>
+                    <span><i class="fa-regular fa-calendar" aria-hidden="true"></i>September 2023 – May 2027</span>
+                  </div>
+                </div>
+                <div class="edu-score-box">
+                  <div class="edu-score-num">9.51</div>
+                  <div class="edu-score-label">CGPA / 10</div>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="edu-item reveal reveal-delay-1">
+            <span class="edu-marker" aria-hidden="true"></span>
+            <article class="edu-card">
+              <div class="edu-top-row">
+                <div>
+                  <h3 class="edu-degree">Intermediate – MPC</h3>
+                  <p class="edu-school">Pragati Vidyalaya Junior College</p>
+                  <div class="edu-meta">
+                    <span><i class="fa-solid fa-location-dot" aria-hidden="true"></i>Peddapuram, Andhra Pradesh</span>
+                    <span><i class="fa-regular fa-calendar" aria-hidden="true"></i>August 2021 – April 2023</span>
+                  </div>
+                </div>
+                <div class="edu-score-box">
+                  <div class="edu-score-num">98.8%</div>
+                  <div class="edu-score-label">Percentage</div>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="edu-item reveal reveal-delay-2">
+            <span class="edu-marker" aria-hidden="true"></span>
+            <article class="edu-card">
+              <div class="edu-top-row">
+                <div>
+                  <h3 class="edu-degree">SSC (Secondary School Certificate)</h3>
+                  <p class="edu-school">Bhashyam Public School</p>
+                  <div class="edu-meta">
+                    <span><i class="fa-solid fa-location-dot" aria-hidden="true"></i>Rayavaram, Konaseema, Andhra Pradesh</span>
+                    <span><i class="fa-regular fa-calendar" aria-hidden="true"></i>June 2020 – April 2021</span>
+                  </div>
+                </div>
+                <div class="edu-score-box">
+                  <div class="edu-score-num">100%</div>
+                  <div class="edu-score-label">Percentage</div>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         TECHNICAL SKILLS (Zero fabricated percentages)
+         ==================================================================== -->
+    <section id="skills" class="section-pad">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow"><span class="dot"></span> Technical Skills</span>
+          <h2 class="section-title">Engineering Toolkit</h2>
+          <p class="section-subtitle">
+            Technologies and computer science foundations applied across coursework, virtual internships, and verified GitHub repositories.
+          </p>
+          <div class="section-divider-accent"></div>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-md-6 col-lg-4 reveal">
+            <div class="skill-group-card">
+              <div class="skill-group-header">
+                <div class="skill-group-icon"><i class="fa-solid fa-code" aria-hidden="true"></i></div>
+                <div>
+                  <h3 class="skill-group-title">Programming Languages</h3>
+                  <p class="skill-group-note">Core problem-solving &amp; project code</p>
+                </div>
+              </div>
+              <div class="skill-chip-list">
+                <span class="skill-chip"><i class="fa-solid fa-c" aria-hidden="true"></i> C</span>
+                <span class="skill-chip"><i class="fa-brands fa-java" aria-hidden="true"></i> Java</span>
+                <span class="skill-chip"><i class="fa-brands fa-python" aria-hidden="true"></i> Python</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4 reveal reveal-delay-1">
+            <div class="skill-group-card accent-pink">
+              <div class="skill-group-header">
+                <div class="skill-group-icon"><i class="fa-solid fa-microchip" aria-hidden="true"></i></div>
+                <div>
+                  <h3 class="skill-group-title">Core Computer Science</h3>
+                  <p class="skill-group-note">Strong engineering foundations</p>
+                </div>
+              </div>
+              <div class="skill-chip-list">
+                <span class="skill-chip"><i class="fa-solid fa-sitemap" aria-hidden="true"></i> Data Structures &amp; Algorithms</span>
+                <span class="skill-chip"><i class="fa-solid fa-cubes" aria-hidden="true"></i> OOP</span>
+                <span class="skill-chip"><i class="fa-solid fa-database" aria-hidden="true"></i> DBMS</span>
+                <span class="skill-chip"><i class="fa-solid fa-gears" aria-hidden="true"></i> Operating Systems</span>
+                <span class="skill-chip"><i class="fa-solid fa-network-wired" aria-hidden="true"></i> Computer Networks</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4 reveal reveal-delay-2">
+            <div class="skill-group-card">
+              <div class="skill-group-header">
+                <div class="skill-group-icon"><i class="fa-solid fa-laptop-code" aria-hidden="true"></i></div>
+                <div>
+                  <h3 class="skill-group-title">Web Development</h3>
+                  <p class="skill-group-note">Responsive interfaces &amp; frontends</p>
+                </div>
+              </div>
+              <div class="skill-chip-list">
+                <span class="skill-chip"><i class="fa-brands fa-html5" aria-hidden="true"></i> HTML5</span>
+                <span class="skill-chip"><i class="fa-brands fa-css3-alt" aria-hidden="true"></i> CSS3</span>
+                <span class="skill-chip"><i class="fa-brands fa-js" aria-hidden="true"></i> JavaScript</span>
+                <span class="skill-chip"><i class="fa-brands fa-react" aria-hidden="true"></i> React.js</span>
+                <span class="skill-chip"><i class="fa-brands fa-bootstrap" aria-hidden="true"></i> Bootstrap 5</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-6 reveal reveal-delay-1">
+            <div class="skill-group-card accent-pink">
+              <div class="skill-group-header">
+                <div class="skill-group-icon"><i class="fa-solid fa-toolbox" aria-hidden="true"></i></div>
+                <div>
+                  <h3 class="skill-group-title">Databases &amp; Developer Tools</h3>
+                  <p class="skill-group-note">Version control, data &amp; build workflow</p>
+                </div>
+              </div>
+              <div class="skill-chip-list">
+                <span class="skill-chip"><i class="fa-solid fa-database" aria-hidden="true"></i> MySQL</span>
+                <span class="skill-chip"><i class="fa-solid fa-leaf" aria-hidden="true"></i> MongoDB</span>
+                <span class="skill-chip"><i class="fa-brands fa-npm" aria-hidden="true"></i> npm</span>
+                <span class="skill-chip"><i class="fa-brands fa-git-alt" aria-hidden="true"></i> Git</span>
+                <span class="skill-chip"><i class="fa-brands fa-github" aria-hidden="true"></i> GitHub</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-12 col-lg-6 reveal reveal-delay-2">
+            <div class="skill-group-card">
+              <div class="skill-group-header">
+                <div class="skill-group-icon"><i class="fa-solid fa-wand-magic-sparkles" aria-hidden="true"></i></div>
+                <div>
+                  <h3 class="skill-group-title">AI, Data Science &amp; Cloud</h3>
+                  <p class="skill-group-note">Applied ML, data libraries &amp; cloud platforms</p>
+                </div>
+              </div>
+              <div class="skill-chip-list">
+                <span class="skill-chip"><i class="fa-solid fa-brain" aria-hidden="true"></i> Machine Learning</span>
+                <span class="skill-chip"><i class="fa-solid fa-sparkles fa-wand-magic-sparkles" aria-hidden="true"></i> Generative AI</span>
+                <span class="skill-chip"><i class="fa-solid fa-magnifying-glass-chart" aria-hidden="true"></i> Pandas &amp; NumPy</span>
+                <span class="skill-chip"><i class="fa-solid fa-chart-line" aria-hidden="true"></i> Scikit-learn</span>
+                <span class="skill-chip"><i class="fa-solid fa-comment-dots" aria-hidden="true"></i> Prompt Engineering</span>
+                <span class="skill-chip"><i class="fa-brands fa-aws" aria-hidden="true"></i> AWS</span>
+                <span class="skill-chip"><i class="fa-brands fa-google" aria-hidden="true"></i> Google Cloud</span>
+                <span class="skill-chip"><i class="fa-solid fa-cloud" aria-hidden="true"></i> ServiceNow &amp; Salesforce</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         INTERNSHIP EXPERIENCE
+         ==================================================================== -->
+    <section id="internships" class="section-pad section-pink-wash">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow"><span class="dot"></span> Internships</span>
+          <h2 class="section-title">Practical &amp; Virtual Internships</h2>
+          <p class="section-subtitle">
+            Hands-on learning across Artificial Intelligence, Machine Learning, Data Engineering, Cloud, and Cybersecurity programs.
+          </p>
+          <div class="section-divider-accent"></div>
+        </div>
+
+        <div class="verification-note reveal">
+          <i class="fa-solid fa-circle-info" aria-hidden="true"></i>
+          <div>
+            <strong>Resume Attached &amp; Certificate Sync:</strong> Your latest resume PDF (<code class="mono">KOPPULA_LAKSHMI_SOWJANYA_ATS_RESUME.pdf</code>) is attached for download. Original Drive certificate PDFs/images will auto-display here once Google Drive access is granted or files are placed in <code class="mono">assets/internships/</code>.
+          </div>
+        </div>
+
+        <div class="row g-4" id="internshipsGrid"></div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         PROJECT SHOWCASE (TOP 6 VERIFIED GITHUB REPOS)
+         ==================================================================== -->
+    <section id="projects" class="section-pad section-tint">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow"><span class="dot"></span> Project Showcase</span>
+          <h2 class="section-title">Featured Engineering Projects</h2>
+          <p class="section-subtitle">
+            Six verified repositories selected from 46 inspected GitHub projects for technical depth, real-world relevance, and implementation quality.
+          </p>
+          <div class="section-divider-accent"></div>
+        </div>
+
+        <div class="filter-bar" id="projectFilterBar" role="group" aria-label="Filter projects by category">
+          <button type="button" class="filter-btn active" data-filter="All" aria-pressed="true">All Projects</button>
+          <button type="button" class="filter-btn" data-filter="AI/ML" aria-pressed="false">AI/ML</button>
+          <button type="button" class="filter-btn" data-filter="Full Stack" aria-pressed="false">Full Stack</button>
+          <button type="button" class="filter-btn" data-filter="Web Development" aria-pressed="false">Web Development</button>
+          <button type="button" class="filter-btn" data-filter="IoT" aria-pressed="false">IoT</button>
+        </div>
+
+        <div class="row g-4" id="projectsGrid"></div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         ACHIEVEMENTS & AWARDS
+         ==================================================================== -->
+    <section id="achievements" class="section-pad">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow"><span class="dot"></span> Achievements &amp; Awards</span>
+          <h2 class="section-title">Recognitions &amp; Research Work</h2>
+          <p class="section-subtitle">
+            Competitive milestones, project expo wins, technical presentations, and authored research work.
+          </p>
+          <div class="section-divider-accent"></div>
+        </div>
+
+        <div class="row g-4" id="achievementsGrid"></div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         CERTIFICATIONS GALLERY
+         ==================================================================== -->
+    <section id="certifications" class="section-pad section-pink-wash">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow"><span class="dot"></span> Certifications</span>
+          <h2 class="section-title">Credentials &amp; Continuous Learning</h2>
+          <p class="section-subtitle">
+            Professional industry certifications clearly separated from NPTEL coursework and skill-completion certificates.
+          </p>
+          <div class="section-divider-accent"></div>
+        </div>
+
+        <div class="filter-bar" id="certFilterBar" role="group" aria-label="Filter certifications by issuer or category">
+          <button type="button" class="filter-btn active" data-filter="All" aria-pressed="true">All</button>
+          <button type="button" class="filter-btn" data-filter="AWS" aria-pressed="false">AWS</button>
+          <button type="button" class="filter-btn" data-filter="ServiceNow" aria-pressed="false">ServiceNow</button>
+          <button type="button" class="filter-btn" data-filter="Salesforce" aria-pressed="false">Salesforce</button>
+          <button type="button" class="filter-btn" data-filter="NPTEL" aria-pressed="false">NPTEL</button>
+          <button type="button" class="filter-btn" data-filter="Google" aria-pressed="false">Google</button>
+          <button type="button" class="filter-btn" data-filter="Programming" aria-pressed="false">Programming</button>
+          <button type="button" class="filter-btn" data-filter="Web Development" aria-pressed="false">Web Development</button>
+          <button type="button" class="filter-btn" data-filter="Other Certifications" aria-pressed="false">Other Certifications</button>
+        </div>
+
+        <div id="certificationsContainer"></div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         LEADERSHIP & EXTRACURRICULAR ACTIVITIES
+         ==================================================================== -->
+    <section id="leadership" class="section-pad section-tint">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow"><span class="dot"></span> Leadership &amp; Activities</span>
+          <h2 class="section-title">Beyond the Code Editor</h2>
+          <p class="section-subtitle">
+            Community involvement, event coordination, teamwork, and technical participation shaping well-rounded engineering leadership.
+          </p>
+          <div class="section-divider-accent"></div>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-md-6 col-lg-4 reveal">
+            <article class="leadership-card mint">
+              <div class="leadership-icon"><i class="fa-solid fa-flag" aria-hidden="true"></i></div>
+              <h3>NCC (National Cadet Corps)</h3>
+              <p>Active participation fostering discipline, resilience, teamwork, structured responsibility, and confident decision-making.</p>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-4 reveal reveal-delay-1">
+            <article class="leadership-card">
+              <div class="leadership-icon"><i class="fa-solid fa-hands-holding-circle" aria-hidden="true"></i></div>
+              <h3>NSS (National Service Scheme)</h3>
+              <p>Community service involvement reinforcing social responsibility, empathy, adaptability, and collaborative execution.</p>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-4 reveal reveal-delay-2">
+            <article class="leadership-card mint">
+              <div class="leadership-icon"><i class="fa-solid fa-people-group" aria-hidden="true"></i></div>
+              <h3>Rotaract Club</h3>
+              <p>Engaged in student club initiatives and collaborative campus activities, including winning the Rotaract Club Educational Hunt.</p>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-4 reveal">
+            <article class="leadership-card">
+              <div class="leadership-icon"><i class="fa-solid fa-chess-queen" aria-hidden="true"></i></div>
+              <h3>Team Lead – Tech QuizMind Sprint</h3>
+              <p>Led the team at Strides during the Tech QuizMind Sprint event, coordinating preparation, strategy, and real-time decision-making.</p>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-4 reveal reveal-delay-1">
+            <article class="leadership-card mint">
+              <div class="leadership-icon"><i class="fa-solid fa-laptop-file" aria-hidden="true"></i></div>
+              <h3>Hackathons &amp; Technical Events</h3>
+              <p>Regular participant across hackathons, coding challenges, and project expos—transforming ideas into working prototypes under deadlines.</p>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-4 reveal reveal-delay-2">
+            <article class="leadership-card">
+              <div class="leadership-icon"><i class="fa-solid fa-microphone-lines" aria-hidden="true"></i></div>
+              <h3>Team Coordination &amp; Presentations</h3>
+              <p>Experienced in collaborating across student teams, coordinating event deliverables, and presenting technical concepts clearly.</p>
+            </article>
+          </div>
+        </div>
+
+        <div class="text-center mt-5 reveal">
+          <p class="small fw-bold text-uppercase text-muted mb-3" style="letter-spacing:0.08em;">Core Interpersonal Strengths</p>
+          <div class="d-flex flex-wrap justify-content-center gap-2">
+            <span class="focus-pill">Leadership</span>
+            <span class="focus-pill pink">Communication</span>
+            <span class="focus-pill">Team Collaboration</span>
+            <span class="focus-pill pink">Event Coordination</span>
+            <span class="focus-pill">Adaptability</span>
+            <span class="focus-pill pink">Decision-Making</span>
+            <span class="focus-pill">Problem-Solving</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         CONTACT SECTION
+         ==================================================================== -->
+    <section id="contact" class="section-pad">
+      <div class="container">
+        <div class="contact-shell reveal">
+          <div class="section-header mb-4">
+            <span class="section-eyebrow"><span class="dot"></span> Contact</span>
+            <h2 class="section-title">Let's Build Something Amazing <span class="serif-italic text-green-deep">Together!</span></h2>
+            <p class="section-subtitle">
+              I am always interested in learning, collaborating, building innovative solutions, and exploring exciting opportunities in software engineering.
+            </p>
+          </div>
+
+          <div class="row g-3 mb-4 position-relative" style="z-index:1;">
+            <div class="col-lg-5">
+              <div class="contact-info-card">
+                <div class="contact-info-icon"><i class="fa-regular fa-envelope" aria-hidden="true"></i></div>
+                <div class="min-w-0">
+                  <div class="contact-info-label">Email</div>
+                  <a href="mailto:koppulalakshmisowjanya@gmail.com" class="contact-info-value">
+                    koppulalakshmisowjanya@gmail.com
+                  </a>
+                </div>
+                <button type="button" class="copy-email-btn" id="copyEmailBtn" aria-label="Copy email address">
+                  <i class="fa-regular fa-copy me-1" aria-hidden="true"></i>Copy
+                </button>
+              </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+              <a href="tel:+918019045789" class="contact-info-card text-decoration-none">
+                <div class="contact-info-icon"><i class="fa-solid fa-phone" aria-hidden="true"></i></div>
+                <div>
+                  <div class="contact-info-label">Phone</div>
+                  <div class="contact-info-value">+91 8019045789</div>
+                </div>
+              </a>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+              <div class="contact-info-card">
+                <div class="contact-info-icon"><i class="fa-solid fa-location-dot" aria-hidden="true"></i></div>
+                <div>
+                  <div class="contact-info-label">Location</div>
+                  <div class="contact-info-value">Andhra Pradesh, India</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- All 6 Verified Professional Profiles -->
+          <div class="row g-2 mb-4 position-relative" style="z-index:1;">
+            <div class="col-6 col-md-4 col-lg-2">
+              <a href="https://www.linkedin.com/in/lakshmi-sowjanya-koppula-b95920295/" target="_blank" rel="noopener noreferrer"
+                 class="profile-grid-link justify-content-center" aria-label="LinkedIn profile (opens in new tab)">
+                <i class="fa-brands fa-linkedin" aria-hidden="true"></i><span>LinkedIn</span>
+              </a>
+            </div>
+            <div class="col-6 col-md-4 col-lg-2">
+              <a href="https://github.com/23A31A0514" target="_blank" rel="noopener noreferrer"
+                 class="profile-grid-link justify-content-center" aria-label="GitHub profile (opens in new tab)">
+                <i class="fa-brands fa-github" aria-hidden="true"></i><span>GitHub</span>
+              </a>
+            </div>
+            <div class="col-6 col-md-4 col-lg-2">
+              <a href="https://leetcode.com/u/23A31A0514/" target="_blank" rel="noopener noreferrer"
+                 class="profile-grid-link justify-content-center" aria-label="LeetCode profile (opens in new tab)">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M13.483 0a1.374 1.374 0 0 0-.961.438L7.116 6.226l-3.854 4.126a5.266 5.266 0 0 0-1.209 2.104 5.35 5.35 0 0 0-.125.513 5.527 5.527 0 0 0 .062 2.362 5.83 5.83 0 0 0 .349 1.017 5.938 5.938 0 0 0 1.271 1.818l4.277 4.193.039.038c2.248 2.165 5.852 2.133 8.063-.074l2.396-2.392c.54-.54.54-1.414.003-1.955a1.378 1.378 0 0 0-1.951-.003l-2.396 2.392a3.021 3.021 0 0 1-4.205.038l-.02-.019-4.276-4.193c-.652-.64-.972-1.469-.948-2.263a2.68 2.68 0 0 1 .066-.523 2.545 2.545 0 0 1 .619-1.164L9.13 8.114c1.058-1.134 3.204-1.27 4.43-.278l3.501 2.831c.593.48 1.461.387 1.94-.207a1.384 1.384 0 0 0-.207-1.943l-3.5-2.831c-.8-.647-1.766-1.045-2.774-1.202l2.015-2.158A1.384 1.384 0 0 0 13.483 0zm-2.866 12.815a1.38 1.38 0 0 0-1.38 1.382 1.38 1.38 0 0 0 1.38 1.382H20.79a1.38 1.38 0 0 0 1.38-1.382 1.38 1.38 0 0 0-1.38-1.382z"/>
+                </svg><span>LeetCode</span>
+              </a>
+            </div>
+            <div class="col-6 col-md-4 col-lg-2">
+              <a href="https://www.hackerrank.com/profile/23A31A0514" target="_blank" rel="noopener noreferrer"
+                 class="profile-grid-link justify-content-center" aria-label="HackerRank profile (opens in new tab)">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M12 0c1.285 0 9.75 4.886 10.392 6 .645 1.115.645 10.885 0 12S13.287 24 12 24s-9.75-4.885-10.395-6c-.641-1.115-.641-10.885 0-12C2.25 4.886 10.715 0 12 0zm2.295 6.799c-.141 0-.258.115-.258.258v3.875H9.963V6.908h.701c.141 0 .254-.115.254-.258 0-.094-.049-.176-.123-.221L9.223 4.92c-.049-.063-.141-.109-.226-.109-.084 0-.16.045-.207.107L7.11 6.43c-.072.045-.12.126-.12.218 0 .143.113.258.255.258h.704l.008 10.035c0 .145.111.258.254.258h1.492c.142 0 .259-.115.259-.256v-4.004h4.073v4.152h-.699c-.143 0-.256.115-.256.258 0 .092.048.174.119.219l1.579 1.51c.044.061.141.109.225.109.085 0 .159-.045.208-.109l1.679-1.51c.072-.045.12-.127.12-.219 0-.143-.115-.258-.255-.258h-.704l-.007-10.034c0-.145-.114-.26-.255-.26z"/>
+                </svg><span>HackerRank</span>
+              </a>
+            </div>
+            <div class="col-6 col-md-4 col-lg-2">
+              <a href="https://www.geeksforgeeks.org/user/koppulalaksh1a3k/" target="_blank" rel="noopener noreferrer"
+                 class="profile-grid-link justify-content-center" aria-label="GeeksforGeeks profile (opens in new tab)">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M21.45 14.315c-.143.28-.334.532-.565.745a3.691 3.691 0 0 1-1.104.695 4.51 4.51 0 0 1-3.116-.016 3.79 3.79 0 0 1-2.135-2.078 3.571 3.571 0 0 1-.13-.353h-4.79c-.04.122-.085.24-.13.353a3.79 3.79 0 0 1-2.136 2.078 4.51 4.51 0 0 1-3.115.016 3.691 3.691 0 0 1-1.104-.695 2.903 2.903 0 0 1-.566-.745 2.68 2.68 0 0 1-.27-.983H0c.014.487.114.967.295 1.42a4.682 4.682 0 0 0 1.076 1.564c.546.502 1.2.883 1.91 1.114.773.249 1.588.352 2.398.302a5.515 5.515 0 0 0 2.556-.698 5.207 5.207 0 0 0 1.922-1.809 5.833 5.833 0 0 0 .56-1.158h2.566c.145.402.333.79.56 1.158a5.207 5.207 0 0 0 1.922 1.809 5.515 5.515 0 0 0 2.556.698c.81.05 1.625-.053 2.398-.302a5.197 5.197 0 0 0 1.91-1.114 4.682 4.682 0 0 0 1.076-1.564c.181-.453.281-.933.295-1.42h-2.284a2.68 2.68 0 0 1-.27.983zM5.62 9.217c.59-.266 1.245-.364 1.889-.282a3.9 3.9 0 0 1 1.674.664c.42.297.768.68 1.018 1.124l1.797-.948a5.242 5.242 0 0 0-1.693-1.874 5.84 5.84 0 0 0-2.502-.99 5.95 5.95 0 0 0-2.828.423 5.297 5.297 0 0 0-2.17 1.682A4.864 4.864 0 0 0 2.025 11h2.142a2.927 2.927 0 0 1 .486-.994 3.45 3.45 0 0 1 .967-.789zm12.76 0a3.45 3.45 0 0 1 .967.789c.212.297.376.631.486.994h2.142a4.864 4.864 0 0 0-.78-1.984 5.297 5.297 0 0 0-2.17-1.682 5.95 5.95 0 0 0-2.828-.423 5.84 5.84 0 0 0-2.502.99 5.242 5.242 0 0 0-1.693 1.874l1.797.948a3.474 3.474 0 0 1 1.018-1.124 3.9 3.9 0 0 1 1.674-.664c.644-.082 1.299.016 1.889.282z"/>
+                </svg><span>GfG</span>
+              </a>
+            </div>
+            <div class="col-6 col-md-4 col-lg-2">
+              <a href="https://www.codechef.com/users/sowji_03" target="_blank" rel="noopener noreferrer"
+                 class="profile-grid-link justify-content-center" aria-label="CodeChef profile (opens in new tab)">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M12 2C9.3 2 7 3.7 6.2 6.1 4.2 6.4 2.7 8.1 2.7 10.2c0 1.9 1.3 3.5 3.1 4V19c0 1.1.9 2 2 2h8.4c1.1 0 2-.9 2-2v-4.8c1.8-.5 3.1-2.1 3.1-4 0-2.1-1.5-3.8-3.5-4.1C17 3.7 14.7 2 12 2zm0 2c1.9 0 3.5 1.2 4 3l.2.7.7.1c1.3.1 2.4 1.1 2.4 2.4 0 1.1-.8 2.1-1.9 2.3l-.8.2V19H7.4v-6.3l-.8-.2c-1.1-.2-1.9-1.2-1.9-2.3 0-1.3 1.1-2.3 2.4-2.4l.7-.1.2-.7C8.5 5.2 10.1 4 12 4zm-2 11h1.5v2.5H10V15zm2.5 0H14v2.5h-1.5V15z"/>
+                </svg><span>CodeChef</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="d-flex flex-wrap justify-content-center gap-3 position-relative" style="z-index:1;">
+            <a href="mailto:koppulalakshmisowjanya@gmail.com" class="btn-brand-primary">
+              <i class="fa-solid fa-envelope" aria-hidden="true"></i> Send Email
+            </a>
+            <a href="tel:+918019045789" class="btn-brand-secondary">
+              <i class="fa-solid fa-phone" aria-hidden="true"></i> Call Me
+            </a>
+            <a href="https://www.linkedin.com/in/lakshmi-sowjanya-koppula-b95920295/" target="_blank" rel="noopener noreferrer" class="btn-brand-outline">
+              <i class="fa-brands fa-linkedin-in" aria-hidden="true"></i> LinkedIn
+            </a>
+            <a href="https://github.com/23A31A0514" target="_blank" rel="noopener noreferrer" class="btn-brand-outline">
+              <i class="fa-brands fa-github" aria-hidden="true"></i> GitHub
+            </a>
+            <a href="assets/resume/KOPPULA_LAKSHMI_SOWJANYA_ATS_RESUME.pdf"
+               download="KOPPULA_LAKSHMI_SOWJANYA_ATS_RESUME.pdf"
+               data-resume-download
+               class="btn-brand-outline">
+              <i class="fa-solid fa-download" aria-hidden="true"></i> Download Resume
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ======================================================================
+       FOOTER
+       ====================================================================== -->
+  <footer class="portfolio-footer">
+    <div class="container">
+      <div class="row gy-3 align-items-center">
+        <div class="col-md-4 text-center text-md-start">
+          <div class="footer-brand">SOWJANYA<span class="brand-dot" aria-hidden="true"></span></div>
+          <p class="small text-secondary-custom mb-0">Koppula Lakshmi Sowjanya · Software Engineer Portfolio</p>
+        </div>
+        <div class="col-md-4">
+          <div class="footer-links">
+            <a href="#about">About</a>
+            <a href="#projects">Projects</a>
+            <a href="#internships">Internships</a>
+            <a href="#certifications">Certifications</a>
+            <a href="#contact">Contact</a>
+          </div>
+        </div>
+        <div class="col-md-4 text-center text-md-end">
+          <a href="assets/resume/KOPPULA_LAKSHMI_SOWJANYA_ATS_RESUME.pdf"
+             download="KOPPULA_LAKSHMI_SOWJANYA_ATS_RESUME.pdf"
+             data-resume-download
+             class="btn-brand-primary btn-sm-pill">
+            <i class="fa-solid fa-download" aria-hidden="true"></i> Download Resume
+          </a>
+        </div>
+      </div>
+      <hr class="my-3" style="border-color: var(--border-subtle);" />
+      <p class="text-center small text-secondary-custom mb-0">
+        &copy; <span id="currentYear">2026</span> Koppula Lakshmi Sowjanya. All rights reserved. Built with HTML5, CSS3, Bootstrap 5 &amp; Vanilla JavaScript.
+      </p>
+    </div>
+  </footer>
+
+  <!-- ======================================================================
+       PROJECT CASE-STUDY MODAL
+       ====================================================================== -->
+  <div class="modal fade portfolio-modal" id="projectModal" tabindex="-1" aria-labelledby="projectModalTitle" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title fw-bold text-green-deep" id="projectModalTitle">Project Details</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close project details"></button>
+        </div>
+        <div class="modal-body" id="projectModalBody"></div>
+        <div class="modal-footer" id="projectModalFooter"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ======================================================================
+       CERTIFICATE / ACHIEVEMENT LIGHTBOX MODAL
+       ====================================================================== -->
+  <div class="modal fade portfolio-modal" id="certificateModal" tabindex="-1" aria-labelledby="certificateModalTitle" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title fw-bold text-green-deep" id="certificateModalTitle">Certificate Preview</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close certificate preview"></button>
+        </div>
+        <div class="modal-body" id="certificateModalBody"></div>
+        <div class="modal-footer" id="certificateModalFooter"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Back to Top & Toast -->
+  <button type="button" class="back-to-top" id="backToTopBtn" aria-label="Back to top">
+    <i class="fa-solid fa-arrow-up" aria-hidden="true"></i>
+  </button>
+  <div class="portfolio-toast" id="portfolioToast" role="status" aria-live="polite"></div>
+
+  <!-- Bootstrap 5 JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Portfolio Data & Scripts -->
+  <script src="js/projects.js"></script>
+  <script src="js/certificates.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

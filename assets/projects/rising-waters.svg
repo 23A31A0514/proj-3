@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" role="img" aria-label="Rising Waters ML flood prediction preview">
+  <defs>
+    <linearGradient id="rwBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#D8F3DC"/>
+      <stop offset="60%" stop-color="#FAFCFA"/>
+      <stop offset="100%" stop-color="#FFF0F5"/>
+    </linearGradient>
+    <linearGradient id="rwWave" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#52B788" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#D8F3DC" stop-opacity="0.1"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="480" fill="url(#rwBg)"/>
+  <rect x="44" y="38" width="712" height="404" rx="22" fill="#FFFFFF" stroke="#B7E4C7" stroke-width="2"/>
+
+  <text x="76" y="88" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#2D6A4F">RISING WATERS · ML EARLY WARNING</text>
+  <text x="76" y="124" font-family="Segoe UI, Arial, sans-serif" font-size="28" font-weight="800" fill="#263238">Flood Prediction System</text>
+
+  <!-- Reported Metric Cards -->
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <rect x="76" y="150" width="142" height="84" rx="16" fill="#2D6A4F"/>
+    <text x="147" y="190" font-size="30" font-weight="800" fill="#FFFFFF" text-anchor="middle">~96%</text>
+    <text x="147" y="216" font-size="11" font-weight="600" fill="#D8F3DC" text-anchor="middle">Reported Accuracy</text>
+
+    <rect x="232" y="150" width="128" height="84" rx="16" fill="#FFF0F5" stroke="#FFC8DD" stroke-width="1.5"/>
+    <text x="296" y="190" font-size="30" font-weight="800" fill="#9E3B63" text-anchor="middle">1.0</text>
+    <text x="296" y="216" font-size="11" font-weight="600" fill="#263238" text-anchor="middle">Precision Score</text>
+
+    <rect x="374" y="150" width="128" height="84" rx="16" fill="#D8F3DC" stroke="#B7E4C7" stroke-width="1.5"/>
+    <text x="438" y="190" font-size="30" font-weight="800" fill="#2D6A4F" text-anchor="middle">0.66</text>
+    <text x="438" y="216" font-size="11" font-weight="600" fill="#263238" text-anchor="middle">Recall Score</text>
+
+    <rect x="516" y="150" width="208" height="84" rx="16" fill="#FAFCFA" stroke="#B7E4C7" stroke-width="1.5"/>
+    <text x="620" y="182" font-size="12" font-weight="700" fill="#2D6A4F" text-anchor="middle">Confusion Matrix</text>
+    <text x="620" y="206" font-family="Consolas, monospace" font-size="15" font-weight="700" fill="#263238" text-anchor="middle">[[26, 0], [1, 2]]</text>
+    <text x="620" y="224" font-size="10" fill="#5C6B73" text-anchor="middle">XGBoost Final Model</text>
+  </g>
+
+  <!-- Chart Area -->
+  <rect x="76" y="254" width="648" height="122" rx="16" fill="#FAFCFA" stroke="#B7E4C7" stroke-width="1.5"/>
+  <path d="M96 346 Q180 282 264 316 T432 288 T600 310 T704 276 L704 362 L96 362 Z" fill="url(#rwWave)"/>
+  <path d="M96 346 Q180 282 264 316 T432 288 T600 310 T704 276" fill="none" stroke="#2D6A4F" stroke-width="3.5" stroke-linecap="round"/>
+  <circle cx="264" cy="316" r="6" fill="#FFC8DD" stroke="#2D6A4F" stroke-width="2"/>
+  <circle cx="432" cy="288" r="6" fill="#FFC8DD" stroke="#2D6A4F" stroke-width="2"/>
+  <circle cx="704" cy="276" r="6" fill="#FFC8DD" stroke="#2D6A4F" stroke-width="2"/>
+  <text x="98" y="278" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" fill="#5C6B73">Seasonal Rainfall &amp; Environmental Inputs (10 features · StandardScaler)</text>
+
+  <!-- Stack Chips -->
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600" text-anchor="middle">
+    <rect x="76" y="392" width="110" height="32" rx="16" fill="#D8F3DC"/>
+    <text x="131" y="412" fill="#2D6A4F">XGBoost</text>
+    <rect x="198" y="392" width="122" height="32" rx="16" fill="#FFF0F5" stroke="#FFC8DD"/>
+    <text x="259" y="412" fill="#263238">Scikit-learn</text>
+    <rect x="332" y="392" width="94" height="32" rx="16" fill="#2D6A4F"/>
+    <text x="379" y="412" fill="#FFFFFF">Flask</text>
+    <rect x="438" y="392" width="114" height="32" rx="16" fill="#F2F9F4" stroke="#B7E4C7"/>
+    <text x="495" y="412" fill="#2D6A4F">Joblib Saved</text>
+    <rect x="564" y="392" width="160" height="32" rx="16" fill="#FFF0F5" stroke="#FFC8DD"/>
+    <text x="644" y="412" fill="#263238">Full SDLC Docs + Demo</text>
+  </g>
+</svg>

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" role="img" aria-label="MediCheck India pediatric cancer awareness and screening preview">
+  <defs>
+    <linearGradient id="mcBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#D8F3DC"/>
+      <stop offset="55%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#FFF0F5"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="480" fill="url(#mcBg)"/>
+  <circle cx="690" cy="110" r="105" fill="#FFC8DD" opacity="0.32"/>
+  <circle cx="110" cy="390" r="110" fill="#B7E4C7" opacity="0.3"/>
+
+  <rect x="44" y="38" width="712" height="404" rx="22" fill="#FFFFFF" stroke="#FFC8DD" stroke-width="2"/>
+  <rect x="76" y="68" width="210" height="28" rx="14" fill="#FFF0F5"/>
+  <text x="181" y="86" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#9E3B63" text-anchor="middle">MEDICHECK INDIA · LIVE</text>
+
+  <text x="76" y="138" font-family="Segoe UI, Arial, sans-serif" font-size="28" font-weight="800" fill="#2D6A4F">Early Pediatric Cancer</text>
+  <text x="76" y="172" font-family="Segoe UI, Arial, sans-serif" font-size="28" font-weight="800" fill="#263238">Screening &amp; Awareness</text>
+  <text x="76" y="204" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#5C6B73">Symptom-weighted risk evaluation, Highcharts India map,</text>
+  <text x="76" y="224" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#5C6B73">Dash analytics dashboard &amp; Scikit-learn ensemble models.</text>
+
+  <!-- Symptom Checklist Card -->
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <rect x="76" y="252" width="330" height="148" rx="16" fill="#F2FBF4" stroke="#B7E4C7" stroke-width="1.5"/>
+    <text x="98" y="280" font-size="12" font-weight="700" fill="#2D6A4F">Symptom Risk Screening Features</text>
+    <rect x="98" y="294" width="128" height="26" rx="13" fill="#FFFFFF" stroke="#B7E4C7"/>
+    <text x="162" y="311" font-size="11" fill="#263238" text-anchor="middle">Fatigue &amp; Fever</text>
+    <rect x="236" y="294" width="146" height="26" rx="13" fill="#FFF0F5" stroke="#FFC8DD"/>
+    <text x="309" y="311" font-size="11" fill="#263238" text-anchor="middle">Weight Loss Signal</text>
+    <rect x="98" y="330" width="146" height="26" rx="13" fill="#FFF0F5" stroke="#FFC8DD"/>
+    <text x="171" y="347" font-size="11" fill="#263238" text-anchor="middle">Bone / Joint Pain</text>
+    <rect x="254" y="330" width="128" height="26" rx="13" fill="#FFFFFF" stroke="#B7E4C7"/>
+    <text x="318" y="347" font-size="11" fill="#263238" text-anchor="middle">Lymph Swelling</text>
+    <text x="98" y="382" font-size="10.5" fill="#5C6B73">Prototype trained on synthetic &amp; augmented demo data</text>
+
+    <!-- Model + Map Abstract Card -->
+    <rect x="434" y="76" width="290" height="324" rx="18" fill="#FFF8FA" stroke="#FFC8DD" stroke-width="1.5"/>
+    <circle cx="579" cy="182" r="78" fill="#D8F3DC" stroke="#2D6A4F" stroke-width="2" stroke-dasharray="6 5"/>
+    <circle cx="579" cy="182" r="48" fill="#FFC8DD" opacity="0.65"/>
+    <!-- Medical Cross -->
+    <rect x="568" y="152" width="22" height="60" rx="6" fill="#2D6A4F"/>
+    <rect x="549" y="171" width="60" height="22" rx="6" fill="#2D6A4F"/>
+    <text x="579" y="290" font-size="14" font-weight="700" fill="#2D6A4F" text-anchor="middle">Ensemble Classifier</text>
+    <text x="579" y="312" font-size="11.5" fill="#5C6B73" text-anchor="middle">RF · Gradient Boosting · SVM · KNN</text>
+    <rect x="466" y="330" width="226" height="44" rx="12" fill="#FFFFFF" stroke="#B7E4C7"/>
+    <text x="579" y="357" font-size="12" font-weight="700" fill="#2D6A4F" text-anchor="middle">Highcharts + Dash + Plotly</text>
+  </g>
+</svg>
