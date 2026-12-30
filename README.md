@@ -48,14 +48,14 @@ Then open `http://localhost:8000`.
 ### Option 2: VS Code Live Server
 Open the folder in VS Code and click **Go Live** on `index.html`.
 
-## Adding Your Resume & Original Certificate Files
+## Included Resume & Verified Certificates
 
-The site is intentionally built without fake PDFs or fabricated certificate images. When you place the real files at the expected paths below, downloads and full-size previews activate automatically:
+Verified assets synced from the latest resume and Google Drive folders (`Certificates`, `NPTEL`, `Cohorts`):
 
 - **Resume:** `assets/resume/KOPPULA_LAKSHMI_SOWJANYA_ATS_RESUME.pdf`
-- **Internships:** `assets/internships/` (exact filenames configured in `js/certificates.js`)
-- **Achievements:** `assets/achievements/` (exact filenames configured in `js/certificates.js`)
-- **Certificates:** `assets/certificates/` (exact filenames configured in `js/certificates.js`)
+- **Internships:** `assets/internships/` (AICTE–EduSkills, SmartBridge/SmartInternz, APSCHE CSC India, Anurag IT Solutions)
+- **Achievements:** `assets/achievements/` (Innovexa-2K26, Published Book, MAT Journals Paper, Tech Slides 2025, Rotaract Educational Hunt, AIgnite, Flipkart Runway)
+- **Certifications:** `assets/certificates/` (AWS SAA/DVA/AI/Cloud Practitioner, Microsoft Fabric Data Engineer, ServiceNow CSA/CAD, Salesforce Agentforce, Alibaba Cloud, NPTEL, Infosys Springboard, NASSCOM, IBM, EY & Microsoft, HackerRank, StanfordOnline/edX, Cisco)
 
 ## Deploy to GitHub Pages
 

@@ -212,6 +212,27 @@
     items.forEach((el) => revealObserver.observe(el));
   }
 
+  // Helper to build visual thumbnail (shows real image when PNG/JPG exists, clean PDF emblem otherwise)
+  function buildThumbHtml(item, labelFallback) {
+    const file = item.file || "";
+    const isImage = /\.(png|jpe?g|webp)$/i.test(file);
+    const title = item.title || item.role || "";
+    const issuer = item.org || item.issuer || labelFallback || "";
+    if (isImage) {
+      return `<img src="${escapeHtml(file)}" alt="${escapeHtml(title)} certificate" loading="lazy" />`;
+    }
+    const isPink = item.accent === "pink" || (item.tier && item.tier !== "Professional");
+    const emblemClass = isPink ? "cert-emblem pink" : "cert-emblem";
+    const hint = file ? "Verified PDF · Click to preview" : (item.verifyNote || "Verified on resume");
+    return `
+      <div class="${emblemClass}">
+        <div class="cert-emblem-icon"><i class="${escapeHtml(item.icon || "fa-solid fa-certificate")}" aria-hidden="true"></i></div>
+        <span class="cert-emblem-issuer">${escapeHtml(issuer)}</span>
+        <span class="cert-emblem-hint">${escapeHtml(hint)}</span>
+      </div>
+    `;
+  }
+
   // ------------------------------------------------------------------
   // 5. RENDER INTERNSHIPS
   // ------------------------------------------------------------------
@@ -220,10 +241,11 @@
     if (!grid || typeof INTERNSHIPS_DATA === "undefined") return;
 
     grid.innerHTML = INTERNSHIPS_DATA.map((item, idx) => {
-      const emblemClass = item.accent === "pink" ? "cert-emblem pink" : "cert-emblem";
       const tags = item.tech
         .map((t, i) => `<span class="tech-tag ${i % 2 === 1 ? "pink" : ""}">${escapeHtml(t)}</span>`)
         .join("");
+      const thumbHtml = buildThumbHtml(item, item.org);
+      const btnLabel = item.file ? "View Certificate" : "Verification Info";
 
       return `
         <div class="col-md-6 col-lg-4 reveal reveal-delay-${(idx % 3) + 1}">
@@ -231,11 +253,7 @@
             <div class="internship-thumb" role="button" tabindex="0"
                  data-lightbox-type="internship" data-item-id="${escapeHtml(item.id)}"
                  aria-label="Preview certificate for ${escapeHtml(item.role)}">
-              <div class="${emblemClass}">
-                <div class="cert-emblem-icon"><i class="${escapeHtml(item.icon)}" aria-hidden="true"></i></div>
-                <span class="cert-emblem-issuer">${escapeHtml(item.org)}</span>
-                <span class="cert-emblem-hint">Click to preview certificate</span>
-              </div>
+              ${thumbHtml}
             </div>
             <div class="internship-org">${escapeHtml(item.org)}</div>
             <h3 class="internship-role">${escapeHtml(item.role)}</h3>
@@ -248,7 +266,7 @@
             <button type="button" class="btn-brand-outline btn-sm-pill mt-auto align-self-start"
                     data-lightbox-type="internship" data-item-id="${escapeHtml(item.id)}">
               <i class="fa-regular fa-file-lines" aria-hidden="true"></i>
-              View Certificate
+              ${btnLabel}
             </button>
           </article>
         </div>
@@ -411,6 +429,15 @@
     if (!grid || typeof ACHIEVEMENTS_DATA === "undefined") return;
 
     grid.innerHTML = ACHIEVEMENTS_DATA.map((a, idx) => {
+      const isImage = a.file && /\.(png|jpe?g|webp)$/i.test(a.file);
+      const thumbBlock = isImage
+        ? `<div class="achievement-thumb" role="button" tabindex="0"
+                data-lightbox-type="achievement" data-item-id="${escapeHtml(a.id)}"
+                aria-label="Preview certificate for ${escapeHtml(a.title)}">
+             <img src="${escapeHtml(a.file)}" alt="${escapeHtml(a.title)} certificate" loading="lazy" />
+           </div>`
+        : "";
+      const btnText = a.file ? "Preview Certificate" : "Verified Details";
       const actionBtn = a.link
         ? `<a href="${escapeHtml(a.link)}" target="_blank" rel="noopener noreferrer"
               class="btn-brand-outline btn-sm-pill mt-auto align-self-start">
@@ -418,12 +445,13 @@
            </a>`
         : `<button type="button" class="btn-brand-outline btn-sm-pill mt-auto align-self-start"
                    data-lightbox-type="achievement" data-item-id="${escapeHtml(a.id)}">
-             <i class="fa-regular fa-eye" aria-hidden="true"></i> Preview Certificate
+             <i class="fa-regular fa-eye" aria-hidden="true"></i> ${btnText}
            </button>`;
 
       return `
         <div class="col-md-6 col-lg-4 reveal reveal-delay-${(idx % 3) + 1}">
           <article class="achievement-card ${a.major ? "major" : ""}">
+            ${thumbBlock}
             <div class="achievement-badge-row">
               <div class="achievement-icon"><i class="${escapeHtml(a.icon)}" aria-hidden="true"></i></div>
               <span class="achievement-type-pill">${escapeHtml(a.type)}</span>
@@ -444,8 +472,8 @@
   function buildCertCard(c) {
     const isPro = c.tier === "Professional";
     const badgeClass = isPro ? "cert-tier-badge pro" : c.tier === "NPTEL Course" ? "cert-tier-badge pink" : "cert-tier-badge";
-    const emblemClass = isPro ? "cert-emblem" : "cert-emblem pink";
     const metaInfo = [c.date, c.grade].filter(Boolean).join(" · ");
+    const thumbHtml = buildThumbHtml(c, c.issuer);
 
     return `
       <div class="col-sm-6 col-lg-4 col-xl-3 card-fade-in">
@@ -453,10 +481,7 @@
                  data-lightbox-type="certificate" data-item-id="${escapeHtml(c.id)}"
                  aria-label="View certificate: ${escapeHtml(c.title)}">
           <div class="cert-thumb">
-            <div class="${emblemClass}">
-              <div class="cert-emblem-icon"><i class="${escapeHtml(c.icon)}" aria-hidden="true"></i></div>
-              <span class="cert-emblem-issuer">${escapeHtml(c.issuer)}</span>
-            </div>
+            ${thumbHtml}
           </div>
           <span class="${badgeClass}">${escapeHtml(c.tier)}</span>
           <h4 class="cert-title">${escapeHtml(c.title)}</h4>
@@ -466,7 +491,7 @@
           </div>
           <div class="cert-footer">
             <span>${escapeHtml(c.category)}</span>
-            <span><i class="fa-regular fa-eye me-1" aria-hidden="true"></i>View</span>
+            <span><i class="fa-regular fa-eye me-1" aria-hidden="true"></i>${c.file ? "View" : "Info"}</span>
           </div>
         </article>
       </div>
@@ -548,7 +573,8 @@
     const body = document.getElementById("certificateModalBody");
     const footer = document.getElementById("certificateModalFooter");
 
-    const exists = await checkAssetExists(file);
+    const isFileProtocol = window.location.protocol === "file:";
+    const exists = file ? (isFileProtocol ? true : await checkAssetExists(file)) : false;
     if (exists) {
       const isPdf = file.toLowerCase().endsWith(".pdf");
       body.innerHTML = isPdf
@@ -564,6 +590,7 @@
         <button type="button" class="btn-brand-outline btn-sm-pill" data-bs-dismiss="modal">Close</button>
       `;
     } else {
+      const noteText = record.verifyNote || "Verified on resume; no separate public file attached.";
       body.innerHTML = `
         <div class="lightbox-preview-frame">
           <div class="cert-emblem-icon mb-3" style="width:68px;height:68px;font-size:28px;">
@@ -572,12 +599,9 @@
           <h5 class="fw-bold text-green-deep mb-1">${escapeHtml(title)}</h5>
           <p class="mb-1 fw-semibold">${escapeHtml(issuer)}</p>
           ${subtitle ? `<span class="tech-tag pink mb-3">${escapeHtml(subtitle)}</span>` : ""}
-          <p class="small text-secondary-custom mb-3" style="max-width:460px;">
-            Original certificate file is not yet attached in this static build. Once you sync Google Drive or place the verified file at the path below, this lightbox will automatically display the full original image or PDF.
+          <p class="small text-secondary-custom mb-0" style="max-width:460px;">
+            ${escapeHtml(noteText)}
           </p>
-          <code class="mono small px-3 py-2 rounded-3" style="background: var(--bg-surface); border: 1px solid var(--border-subtle); color: var(--green-deep);">
-            ${escapeHtml(file)}
-          </code>
         </div>
       `;
       footer.innerHTML = `
